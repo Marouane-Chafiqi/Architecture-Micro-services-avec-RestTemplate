@@ -21,3 +21,6 @@ POST http://localhost:8888/SERVICE-CAR/api/car
      {"brand":"Dacia","model":"Logan","matricule":"12345-A-1","clientId":1}
 GET  http://localhost:8888/SERVICE-CAR/api/car
 GET  http://localhost:8888/SERVICE-CAR/api/car/1
+
+<img width="383" height="167" alt="image" src="https://github.com/user-attachments/assets/3d15a46e-cd1e-4708-8576-9aa3e3d01825" />
+
